@@ -5,8 +5,6 @@ This skill finds which winning ads fit your store's funnel.
 
 It works in Claude Code and Codex.
 
-**Demo video:** [demo/funnel-teardown-demo.mp4](demo/funnel-teardown-demo.mp4)
-
 ## Contents
 
 - [Why Superscale](#why-superscale)
