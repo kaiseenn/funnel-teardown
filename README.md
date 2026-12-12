@@ -33,6 +33,9 @@ Superscale can tell you an ad has run for 150 days, but not what the page it sen
 TinyFish walks that journey as the person the ad was made for, records it, and watches the page for changes afterwards.
 Together they show a brand which winning ads would actually work on its own funnel, which neither tool can do alone.
 
+## HONESTY NOTE
+I didn't realize this at the start but I ran out of Superscale credits, and my agent created ads using Gemini for my demo video.
+
 ## How it works
 
 1. **Audit your funnel.** Give the agent your funnel page or your ad. TinyAgent walks it like a customer and records every step to checkout.
