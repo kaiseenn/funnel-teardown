@@ -8,8 +8,6 @@ It works in Claude Code and Codex.
 
 **Demo video:** [demo/funnel-teardown-demo.mp4](demo/funnel-teardown-demo.mp4)
 
-**Full uncut screen recording of the run:** [claude-session-raw.mov](https://github.com/kaiseenn/funnel-teardown/releases/download/v0.1.0/claude-session-raw.mov) (35 min, 4K) or the [4x speed version](https://github.com/kaiseenn/funnel-teardown/releases/download/v0.1.0/claude-session-4x.mp4)
-
 ## Contents
 
 - [Why Superscale](#why-superscale)
