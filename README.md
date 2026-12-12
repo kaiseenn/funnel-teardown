@@ -6,16 +6,32 @@ This skill finds which winning ads actually fit your store.
 
 It works in Claude Code and Codex.
 
-**Demo:** [demo/funnel-teardown-demo.mp4](demo/funnel-teardown-demo.mp4)
+**Demo video:** [demo/funnel-teardown-demo.mp4](demo/funnel-teardown-demo.mp4)
+
+**Full uncut screen recording of the run:** [claude-session-raw.mov](https://github.com/kaiseenn/funnel-teardown/releases/download/v0.1.0/claude-session-raw.mov) (35 min, 4K) or the [4x speed version](https://github.com/kaiseenn/funnel-teardown/releases/download/v0.1.0/claude-session-4x.mp4)
 
 ## Contents
 
+- [Why Superscale](#why-superscale)
 - [How it works](#how-it-works)
 - [Requirements](#requirements)
 - [Install](#install)
 - [Use it](#use-it)
 - [What you get](#what-you-get)
 - [Safety](#safety)
+
+## Why Superscale
+
+Superscale is the easiest way for an agent to find winning ads and to make new ones.
+It runs as an MCP server inside Claude Code and Codex, it scores every ad by how long it has run and how far it reached, and it can build the new ad in the same chat.
+It has also taken off with DTC brands recently, so its users are exactly the people running Meta ads who would use this.
+
+TinyFish and Superscale cover two halves of the same question.
+Superscale investigates the ad: which ones are winning, what they say, and who they are for.
+TinyFish investigates what happens after the click: the landing page, the quiz, the offer, the cart and the checkout, which only exist if something actually clicks through them in a real browser.
+Superscale can tell you an ad has run for 150 days, but not what the page it sends people to looks like after you scroll, answer the quiz and open the cart.
+TinyFish walks that journey as the person the ad was made for, records it, and watches the page for changes afterwards.
+Together they show a brand which winning ads would actually work on its own funnel, which neither tool can do alone.
 
 ## How it works
 
