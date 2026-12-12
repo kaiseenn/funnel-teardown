@@ -17,16 +17,15 @@ It works in Claude Code and Codex.
 
 ## Why Superscale
 
-I picked Superscale because it is the easiest way for an agent to find winning ads and to make new ones.
-It runs as an MCP server inside Claude Code and Codex, it scores every ad by how long it has run and how far it reached, and it can build the new ad in the same chat.
-It has become popular with DTC brands recently, and those brands are the ones running Meta ads who would use this.
+I picked Superscale because it is the easiest way for an agent to find winning ads and create new ones.
+It runs inside Claude Code and Codex, ranks every ad by how long it has run and how far it reached, and is popular with DTC brands running Meta ads, the people who would use this skill.
 
-TinyFish and Superscale each answer half of one question: will this winning ad work for my store?
-Superscale investigates the ad: which ones are winning, what they say, and who they are for.
-TinyFish investigates what happens after the click: the landing page, the quiz, the offer, the cart and the checkout, which only exist if something actually clicks through them in a real browser.
-Superscale can tell you an ad has run for 150 days, but not what the page it sends people to looks like after you scroll, answer the quiz and open the cart.
-TinyFish walks that journey as the person the ad was made for, records it, and watches the page for changes afterwards.
-Together they show a brand which winning ads would work on its own funnel. Neither tool can do that alone.
+What Superscale can't do is map the customer journey from the ad to the checkout.
+A lot of what makes an ad work lives in the funnel itself: the language on the page, the small details, and the interactions in the quiz, the offer, the cart and the checkout.
+
+That's the part TinyFish covers.
+A TinyAgent clicks through each winning ad's funnel as the person the ad was made for and records every step, and TinyFish Monitors watch those pages for changes.
+Superscale finds the winning ads, and TinyFish shows which of them fit your funnel.
 
 ## HONESTY NOTE
 I didn't realize this at the start but I ran out of Superscale credits, and my agent created ads using Gemini for my demo video.
